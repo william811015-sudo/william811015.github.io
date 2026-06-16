@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高雄地標巡禮</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', 'Noto Sans TC', sans-serif;
+      background: #f5f1eb;
+      color: #2c2c2c;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      color: #fff;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.8;
+    }
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 50px;
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+      width: 100%;
+      transition: transform 0.25s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+    }
+    .card a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    .card a img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .card-body {
+      padding: 24px 28px 28px;
+    }
+    .card-body h2 {
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+    .card-body h2 a:hover {
+      color: #e94560;
+    }
+    .card-body .sub {
+      font-size: 0.9rem;
+      color: #888;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+    .card-body p {
+      color: #555;
+    }
+    .reflection {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px 20px;
+    }
+    .reflection a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+    .reflection-inner {
+      background: #fff;
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+      border-left: 5px solid #1a1a2e;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .reflection a:hover .reflection-inner {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+    }
+    .reflection-inner h3 {
+      font-size: 1.3rem;
+      color: #1a1a2e;
+      margin-bottom: 10px;
+    }
+    .reflection-inner h3::after {
+      content: " ↗";
+      font-size: 0.9rem;
+      color: #e94560;
+    }
+    .reflection-inner p {
+      color: #555;
+      line-height: 1.8;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.85rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>高雄地標巡禮</h1>
+  <p>探索港都最具代表性的建築之美</p>
+</header>
+
+<div class="gallery">
+
+  <div class="card">
+    <a href="2nd.html">
+      <img src="85大樓.png" alt="85大樓">
+    </a>
+    <div class="card-body">
+      <h2><a href="2nd.html">85大樓</a></h2>
+      <div class="sub">高雄之星 · 天際線地標</div>
+      <p>樓高 378 公尺，曾經是全台最高摩天大樓。獨特的「高」字造型設計，是高雄港都最醒目的天際線象徵，頂樓觀景台能 360 度俯瞰高雄市景與台灣海峽。</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <a href="3rd.html">
+      <img src="流行音樂廳.png" alt="流行音樂廳">
+    </a>
+    <div class="card-body">
+      <h2><a href="3rd.html">流行音樂廳</a></h2>
+      <div class="sub">海洋文化 · 音樂搖籃</div>
+      <p>位於愛河出海口，以海浪流線造型為設計靈感。擁有全台最大的室內流行音樂表演場館，是南台灣流行音樂產業的重要據點，夜間燈光倒映水岸更顯迷人。</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <a href="4th.html">
+      <img src="衛武營.png" alt="衛武營">
+    </a>
+    <div class="card-body">
+      <h2><a href="4th.html">衛武營國家藝術文化中心</a></h2>
+      <div class="sub">全世界最大單一屋頂綜合表演場館</div>
+      <p>由荷蘭建築師 Francine Houben 設計，波浪狀流線外觀猶如一艘巨大的太空船。內含歌劇院、音樂廳、戲劇院等四個室內表演廳，衛武營榕樹廣場更是市民最愛的休憩空間。</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="reflection">
+  <a href="5th.html">
+    <div class="reflection-inner">
+      <h3>學習心得</h3>
+      <p>經過一學期的AI生成課程，讓我了解到AI能幫助我完成很多瑣碎的事情，並提高工作效率，讓自己有更多時間做其他事情。</p>
+    </div>
+  </a>
+</div>
+
+<footer>
+  &copy; 高雄地標巡禮
+</footer>
+
+</body>
+</html>
